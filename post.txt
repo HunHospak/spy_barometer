@@ -1,6 +1,6 @@
-Market barometer — 2026-12-01
-• Risk-on score: 50/100 (neutral)
+Market barometer — 2026-12-02
+▲ Risk-on score: 60/100 (risk-on)
   +1.00  VIX 5-day trend
   +1.00  Gold 20-day trend (inverse)
-  -0.63  SPY vs 50-day MA
+  -0.44  SPY vs 50-day MA
 Conditions, not a forecast · not investment advice · arkenlabs.eu
