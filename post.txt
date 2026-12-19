@@ -1,6 +1,6 @@
-Market barometer — 2026-12-18
-▼ Risk-on score: 38/100 (risk-off)
-  -1.00  Breadth (% above MA)
-  -1.00  SPY vs 50-day MA
+Market barometer — 2026-12-19
+• Risk-on score: 59/100 (neutral)
   +1.00  VIX 5-day trend
+  +0.44  VIX level
+  -0.44  Breadth (% above MA)
 Conditions, not a forecast · not investment advice · arkenlabs.eu
