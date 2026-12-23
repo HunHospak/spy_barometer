@@ -1,12 +1,12 @@
 {
   "service": "spy_barometer",
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T02:54:27+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-23T01:48:45+00:00",
+  "status": "active",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-12-22",
-    "risk_on": 68,
+    "as_of": "2026-12-23",
+    "risk_on": 62,
     "label": "risk-on",
     "signals": [
       {
@@ -26,22 +26,22 @@
       {
         "name": "vix_level",
         "label": "VIX level",
-        "value": 17.0,
-        "score": 0.5,
+        "value": 17.350000381469727,
+        "score": 0.44,
         "weight": 1.5
       },
       {
         "name": "vix_trend",
         "label": "VIX 5-day trend",
-        "value": -30.922390985844235,
+        "value": -31.692910858107904,
         "score": 1.0,
         "weight": 1.0
       },
       {
         "name": "gold_trend",
         "label": "Gold 20-day trend (inverse)",
-        "value": null,
-        "score": null,
+        "value": 2.607864947214523,
+        "score": -0.52,
         "weight": 0.7
       },
       {
@@ -53,6 +53,5 @@
       }
     ],
     "disclaimer": "Market-conditions barometer, not a prediction and not investment advice."
-  },
-  "notes": "some signals missing"
+  }
 }
