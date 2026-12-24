@@ -1,54 +1,54 @@
 {
   "service": "spy_barometer",
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T01:48:45+00:00",
+  "generated_at": "2026-12-24T01:59:38+00:00",
   "status": "active",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-12-23",
-    "risk_on": 62,
+    "as_of": "2026-12-24",
+    "risk_on": 64,
     "label": "risk-on",
     "signals": [
       {
         "name": "momentum",
         "label": "SPY 20-day momentum",
-        "value": 6.386519307962925,
-        "score": 1.0,
+        "value": 1.2163832742912535,
+        "score": 0.24,
         "weight": 1.0
       },
       {
         "name": "ma_position",
         "label": "SPY vs 50-day MA",
-        "value": 731.47998046875,
-        "score": -0.2,
+        "value": 728.7000122070312,
+        "score": -0.25,
         "weight": 1.0
       },
       {
         "name": "vix_level",
         "label": "VIX level",
-        "value": 17.350000381469727,
-        "score": 0.44,
+        "value": 15.680000305175781,
+        "score": 0.72,
         "weight": 1.5
       },
       {
         "name": "vix_trend",
         "label": "VIX 5-day trend",
-        "value": -31.692910858107904,
+        "value": -34.03449725195762,
         "score": 1.0,
         "weight": 1.0
       },
       {
         "name": "gold_trend",
         "label": "Gold 20-day trend (inverse)",
-        "value": 2.607864947214523,
-        "score": -0.52,
+        "value": -1.0029416996207707,
+        "score": 0.2,
         "weight": 0.7
       },
       {
         "name": "breadth",
         "label": "Breadth (% above MA)",
-        "value": 36.7,
-        "score": -0.44,
+        "value": 40.0,
+        "score": -0.33,
         "weight": 1.2
       }
     ],
