@@ -1,6 +1,6 @@
-Market barometer — 2026-12-25
-▲ Risk-on score: 67/100 (risk-on)
+Market barometer — 2026-12-26
+▲ Risk-on score: 74/100 (risk-on)
   +0.86  VIX level
   +1.00  VIX 5-day trend
-  +0.50  SPY 20-day momentum
+  +0.72  SPY 20-day momentum
 Conditions, not a forecast · not investment advice · arkenlabs.eu
